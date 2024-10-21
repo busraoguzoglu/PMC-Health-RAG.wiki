@@ -6,5 +6,9 @@ Welcome to the PMC-Health-RAG wiki!
 
 # Project Plan
 
+**Done**
+- Run the RAG code to test the demo.
+
+**Todo**
 - Decide on documents from PMC (Public access)
 - Modify the RAG code to support custom documents.
