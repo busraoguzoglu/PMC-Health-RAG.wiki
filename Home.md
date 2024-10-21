@@ -7,7 +7,7 @@ Welcome to the PMC-Health-RAG wiki!
 # Project Plan
 
 **Done**
-- Run the RAG code to test the demo.
+- Run the RAG code to test the demo. (21.10.2024)
 
 **Todo**
 - Decide on documents from PMC (Public access)
