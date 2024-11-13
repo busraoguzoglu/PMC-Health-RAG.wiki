@@ -8,7 +8,7 @@ Welcome to the PMC-Health-RAG wiki!
 
 **Done**
 - Run the RAG code to test the demo. (21.10.2024)
+- Gathered 5 articles as a starting point from PMC Public Access (13.11.2024)
 
 **Todo**
-- Decide on documents from PMC (Public access)
 - Modify the RAG code to support custom documents.
