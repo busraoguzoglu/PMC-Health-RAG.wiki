@@ -13,4 +13,6 @@ Welcome to the PMC-Health-RAG wiki!
 - Added document preprocessing when chunks are created. (18.11.2024)
 
 **Todo**
-- Modify the RAG code to support custom documents.
+- Delete and create new table does not seem to work. It shows results with older text chunks still. We need to fix this as the next step.
+- Processed documents include tables. Remove tables from text.
+- Add image support.
