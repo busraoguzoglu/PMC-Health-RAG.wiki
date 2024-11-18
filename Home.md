@@ -9,7 +9,7 @@ Welcome to the PMC-Health-RAG wiki!
 **Done**
 - Run the RAG code to test the demo. (21.10.2024)
 - Gathered 5 articles as a starting point from PMC Public Access (13.11.2024)
-- Modifying the simple RAG system to support multiple documents (18.11.2024) 
+- Modified the simple RAG system with Llama2 to support multiple documents (18.11.2024) 
 
 **Todo**
 - Modify the RAG code to support custom documents.
