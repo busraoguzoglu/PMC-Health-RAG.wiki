@@ -21,6 +21,7 @@ Welcome to the PMC-Health-RAG wiki!
 
 - Tables are removed from generated text, preprocessing is improved. (19.11.2024)
 - Pictures are extracted from pdfs, small unnecessary pictures are eliminated. (19.11.2024)
+- LLaVa model is added to generate summaries of pictures. Then they are embedded with sentence_transformers. Added to vector store (19.11.2024)
 
 **Todo**
 - There is a bug. When we add embeddings to vector store number of embeddings in store always go up. This should not happen. This shows we are not able to clean the vector store.
