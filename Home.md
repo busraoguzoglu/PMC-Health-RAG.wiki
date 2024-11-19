@@ -3,6 +3,7 @@ Welcome to the PMC-Health-RAG wiki!
 # Notes on Development
 
 [PostgreSQL Pgvector Usage](https://github.com/busraoguzoglu/PMC-Health-RAG/wiki/PostgreSQL-Pgvector-Usage)
+[Multimodality Design Decisions](https://github.com/busraoguzoglu/PMC-Health-RAG/wiki/Multimodality)
 
 # Project Plan
 
