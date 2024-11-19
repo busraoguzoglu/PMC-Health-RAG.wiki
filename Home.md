@@ -23,4 +23,4 @@ Welcome to the PMC-Health-RAG wiki!
 - Pictures are extracted from pdfs, small unnecessary pictures are eliminated. (19.11.2024)
 
 **Todo**
-- Add image support. Our images consist of flows, and there are not many. Switching to CLIP may cause us to lose precision in textual side. Will try to use Llava to summarize images as text, then embed them with sentence_transformers.
+- There is a bug. When we add embeddings to vector store number of embeddings in store always go up. This should not happen. This shows we are not able to clean the vector store.
