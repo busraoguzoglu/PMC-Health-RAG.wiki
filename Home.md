@@ -24,6 +24,11 @@ Welcome to the PMC-Health-RAG wiki!
 - LLaVa model is added to generate summaries of pictures. Then they are embedded with sentence_transformers. Added to vector store (19.11.2024)
 - Cleaning vector store bug fixed (force drop table, recreate it) (20.11.2024)
 
+----
+
+- Testing DeepEval with custom LLM (Llama3). For this, I asked for access for Llama3: https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+
 **Todo**
+- Change to Llama3 once we get access.
 - Add basic evaluation
 - Create question answer pairs for evaluation.
