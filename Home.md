@@ -28,9 +28,11 @@ Welcome to the PMC-Health-RAG wiki!
 
 - Testing DeepEval with custom LLM (Llama3). For this, I asked for access for Llama3: https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
 Got the access. (20.11.2024)
+- Fixed Llama3 access issue for local development environment. 
 
 **Todo**
-- Fix Llama3 access issue (token not working)
+
+- For Llama3, we may need to switch to collab or aws.
 - Change to Llama3 once we get access.
 - Add basic evaluation
 - Create question answer pairs for evaluation.
