@@ -33,6 +33,7 @@ Got the access. (20.11.2024)
 ----
 
 - Created test QA using GPT4o. Context is given to the model and asked to create random QA pairs, then they were compared with our results and added to the report. (10.12.2024)
+- Creating a version with CLIP to compare the results (11.12.2024)
 
 **Todo**
 
